@@ -1,0 +1,38 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34701.34
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Game", "Game.csproj", "{79617784-17C5-42B7-A55F-E54A127BA69A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Game.Tests", "..\Game.Tests\Game.Tests.csproj", "{58FF5D08-4526-471E-96CA-4605C3A3A88A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "client", "client", "{E411023F-A8E4-4E40-BB27-D86F752BD820}"
+	ProjectSection(SolutionItems) = preProject
+		app.js = app.js
+		index.html = index.html
+		style.css = style.css
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{79617784-17C5-42B7-A55F-E54A127BA69A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{79617784-17C5-42B7-A55F-E54A127BA69A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{79617784-17C5-42B7-A55F-E54A127BA69A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{79617784-17C5-42B7-A55F-E54A127BA69A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{58FF5D08-4526-471E-96CA-4605C3A3A88A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{58FF5D08-4526-471E-96CA-4605C3A3A88A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{58FF5D08-4526-471E-96CA-4605C3A3A88A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{58FF5D08-4526-471E-96CA-4605C3A3A88A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DB39FB61-2AC3-491C-9820-265090E05C30}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,81 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TicTacToe Online</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/8.0.0/signalr.min.js"></script>
+</head>
+<body>
+    <div id="app">
+
+        <section id="auth-screen" class="screen active">
+            <h1 class="logo">TicTacToe<span>.io</span></h1>
+
+            <div class="tabs">
+                <button data-tab="login" class="tab active">Вход</button>
+                <button data-tab="register" class="tab">Регистрация</button>
+            </div>
+
+            <form id="login-form" class="form active">
+                <input id="login-email" placeholder="Email или Имя" required />
+                <input id="login-password" type="password" placeholder="Пароль" required />
+                <button type="submit" class="primary-btn">Войти</button>
+            </form>
+
+            <form id="register-form" class="form">
+                <input id="reg-username" placeholder="Имя" required />
+                <input id="reg-email" type="email" placeholder="Email" required />
+                <input id="reg-password" type="password" placeholder="Пароль" required />
+                <button type="submit" class="primary-btn">Создать аккаунт</button>
+            </form>
+
+            <p id="auth-error" class="error-msg"></p>
+        </section>
+
+        <section id="lobby-screen" class="screen">
+            <header class="glass-panel">
+                <div class="user-info">
+                    <div class="avatar" id="my-avatar">?</div>
+                    <span>Привет, <strong id="me-username">—</strong></span>
+                </div>
+                <button id="logout-btn" class="secondary-btn">Выйти</button>
+            </header>
+
+            <div class="lobby-actions">
+                <button id="create-game-btn" class="primary-btn">Создать игру</button>
+                <button id="refresh-btn" class="secondary-btn">Обновить</button>
+            </div>
+
+            <h2>Активные игры</h2>
+            <ul id="games-list" class="games-list">
+            </ul>
+        </section>
+
+        <section id="game-screen" class="screen">
+            <header class="glass-panel">
+                <button id="back-btn" class="secondary-btn">← В лобби</button>
+                <span id="game-status" class="status-badge">Ожидание...</span>
+            </header>
+
+            <div class="players-panel">
+                <div class="player" id="player-x">
+                    <div class="avatar">X</div>
+                    <span>Игрок 1</span>
+                </div>
+                <div class="vs">VS</div>
+                <div class="player" id="player-o">
+                    <div class="avatar">O</div>
+                    <span>Ожидание...</span>
+                </div>
+            </div>
+
+            <div id="board" class="board"></div>
+            <p id="game-error" class="error-msg"></p>
+        </section>
+
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

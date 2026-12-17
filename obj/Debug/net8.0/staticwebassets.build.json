@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "Hash": "RiFVDqkpbTgfVBCZOsHEm7fGlkzwlR0HNBhwCoZZwOk=",
+  "Source": "Game",
+  "BasePath": "_content/Game",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "Game\\wwwroot",
+      "Source": "Game",
+      "ContentRoot": "C:\\С#\\Game\\wwwroot\\",
+      "BasePath": "_content/Game",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\С#\\Game\\wwwroot\\app.js",
+      "SourceId": "Game",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\С#\\Game\\wwwroot\\",
+      "BasePath": "_content/Game",
+      "RelativePath": "app.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\app.js"
+    },
+    {
+      "Identity": "C:\\С#\\Game\\wwwroot\\index.html",
+      "SourceId": "Game",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\С#\\Game\\wwwroot\\",
+      "BasePath": "_content/Game",
+      "RelativePath": "index.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    },
+    {
+      "Identity": "C:\\С#\\Game\\wwwroot\\style.css",
+      "SourceId": "Game",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\С#\\Game\\wwwroot\\",
+      "BasePath": "_content/Game",
+      "RelativePath": "style.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\style.css"
+    }
+  ]
+}
